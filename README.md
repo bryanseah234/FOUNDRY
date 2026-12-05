@@ -27,6 +27,7 @@ It is deliberately separate from ticket-investigation systems. Its upstream hand
 - [Threat-informed reference scenarios](docs/SCENARIOS.md)
 - [Validation, routing, and audit controls](docs/VALIDATION.md)
 - [Source-contract research plan](docs/SOURCE-CONTRACTS.md)
+- [Settled design decisions](docs/DESIGN-DECISIONS.md)
 - [Delivery roadmap](docs/ROADMAP.md)
 
 ## Status

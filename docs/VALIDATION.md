@@ -11,7 +11,7 @@ Each version has one state. Transition records are immutable and evaluated using
 - Static validation checks schema, permissions, determinism, evidence links, and absence of source-system mutation.
 - Replay validation uses safe historical/pseudonymised and synthetic data with independent expected labels.
 - Shadow mode records prospective findings but does not emit tickets by default.
-- Active mode requires a completed shadow window, minimum sample count, and approved quality/safety gates.
+- Active mode requires a completed shadow window, minimum sample count, and a pre-approved policy version containing quality/safety gates. Per-playbook promotion may then be automatic; it cannot waive a gate.
 
 Missing, stale, or indeterminate inputs fail closed. `retired` is terminal; reactivation needs a new version.
 
@@ -32,6 +32,8 @@ Report TP, FP, FN, precision, recall, F1, duplicate-case rate, merge/split corre
 ## Rollback and kill switch
 
 A safety/integrity failure suspends evaluation and ticket emission. A quality breach returns the version to shadow. An authenticated, audited kill switch disables evaluation, promotion, and outbound routing while keeping the evidence ledger readable. It cannot block systems or make production changes.
+
+Before automatic shadow-to-active promotion is enabled, the accountable SOC/rules-engineering owners must approve numeric thresholds, sample minima, observation windows, ticket-volume caps, routing exceptions, and the false-positive disposition taxonomy. Those are configuration inputs, not values inferred by an AI.
 
 ## Acceptance cases
 

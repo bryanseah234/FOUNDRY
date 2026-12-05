@@ -31,6 +31,23 @@ The AI may retrieve cited threat intelligence, explain evidence, correlate autho
 | Finding | Deterministic predicate result, evidence links, correlation explanation, confidence, and case grouping key. |
 | Transition | Immutable record of validation, promotion, rollback, policy version, and actor/service identity. |
 
+### Evidence envelope
+
+Each normalised event preserves `source_system`, `source_record_id` when provided,
+source event time and timezone, ingestion time, source-native event type, raw-record
+reference, mapping/provenance, and integrity state. `principal_ref`, `device_ref`,
+`resource_ref`, `network_endpoint_ref`, and `activity_ref` are nullable: they must
+never be inferred merely to make a correlation possible.
+
+## Ingestion modes
+
+Use event-driven delivery only after the owner confirms its tenant configuration,
+permission, schema, and measurable lag. Otherwise use a bounded API pull with a
+persisted cursor and overlapping windows for late arrivals; use a scheduled export
+only when its timing is recorded separately from event time. A source without a
+verified interface remains `no-telemetry` and may have a mock adapter, but no
+production-coverage claim.
+
 ## Correlation rule
 
 Never join records on hostname alone. A correlation requires time proximity plus an additional suitable attribute such as a device identifier, user, session, destination, cloud principal, cluster, or institution. Every output must state its join basis and confidence.
