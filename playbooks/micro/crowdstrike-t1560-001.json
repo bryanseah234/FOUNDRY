@@ -1,0 +1,6 @@
+{
+  "id": "crowdstrike-t1560-001", "version": "0.1.0", "type": "micro",
+  "technique": "T1560.001", "source": "crowdstrike", "coverage_state": "candidate-detection",
+  "eligibility": "archive activity with device_ref and activity_ref", "query": "normalized archive activity in a bounded window",
+  "evidence_output": ["source_record_id", "event_time", "device_ref", "activity_ref", "raw_reference"]
+}

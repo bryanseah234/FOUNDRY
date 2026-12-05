@@ -1,0 +1,6 @@
+{
+  "id": "weborion-t1041", "version": "0.1.0", "type": "micro",
+  "technique": "T1041", "source": "weborion", "coverage_state": "no-telemetry",
+  "eligibility": "requires approved WAF export with request and endpoint identity", "query": "disabled until source contract is approved",
+  "evidence_output": ["source_record_id", "event_time", "network_endpoint_ref", "raw_reference"]
+}

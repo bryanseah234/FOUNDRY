@@ -1,0 +1,15 @@
+{
+  "id": "enterprise-data-exfiltration",
+  "version": "0.1.0",
+  "type": "scenario",
+  "lifecycle_state": "draft",
+  "objective": "Identify evidence of collection, staging, and outbound transfer without source-system changes.",
+  "attack_path": ["T1005", "T1560.001", "T1074.001", "T1041", "T1567.002"],
+  "micro_playbooks": [
+    "crowdstrike-t1560-001", "google-secops-t1560-001", "extrahop-t1041",
+    "weborion-t1041", "nexthink-t1560-001", "cyberark-t1074-001",
+    "bigquery-t1567-002", "application-ecs-t1560-001"
+  ],
+  "ticket_route": "review-then-ticket",
+  "correlation_rule": "time proximity plus one shared verified normalized reference; never hostname alone"
+}

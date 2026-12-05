@@ -29,6 +29,23 @@ It is deliberately separate from ticket-investigation systems. Its upstream hand
 - [Source-contract research plan](docs/SOURCE-CONTRACTS.md)
 - [Settled design decisions](docs/DESIGN-DECISIONS.md)
 - [Delivery roadmap](docs/ROADMAP.md)
+- [Source-owner question pack](docs/SOURCE-OWNER-QUESTIONS.md)
+
+## MVP scaffold
+
+The executable scaffold is standard-library Python and uses only synthetic,
+read-only fixtures. It includes normalized evidence contracts, safe mock
+connectors, an append-only local SQLite ledger, eight source-aware candidate
+micro-playbooks, and the generic enterprise data-exfiltration scenario.
+
+Run the checks from the repository root:
+
+```powershell
+python -m unittest discover -s tests
+```
+
+The mock source labels are planning contracts, not proof that a tenant feed is
+enabled. See the source-owner pack before replacing a mock connector.
 
 ## Status
 

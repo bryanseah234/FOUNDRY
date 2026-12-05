@@ -1,0 +1,6 @@
+{
+  "id": "extrahop-t1041", "version": "0.1.0", "type": "micro",
+  "technique": "T1041", "source": "extrahop", "coverage_state": "candidate-detection",
+  "eligibility": "outbound transfer candidate with network_endpoint_ref", "query": "normalized egress activity in a bounded window",
+  "evidence_output": ["source_record_id", "event_time", "device_ref", "network_endpoint_ref", "raw_reference"]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "bigquery-t1567-002", "version": "0.1.0", "type": "micro",
+  "technique": "T1567.002", "source": "bigquery", "coverage_state": "candidate-detection",
+  "eligibility": "data access or export activity with principal_ref and resource_ref", "query": "normalized export and cloud-transfer activity in a bounded window",
+  "evidence_output": ["source_record_id", "event_time", "principal_ref", "resource_ref", "raw_reference"]
+}

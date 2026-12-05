@@ -1,0 +1,8 @@
+[project]
+name = "foundry"
+version = "0.1.0"
+description = "Public-safe deterministic detection-engineering MVP"
+requires-python = ">=3.11"
+
+[tool.unittest]
+start-directory = "tests"

@@ -1,0 +1,6 @@
+{
+  "id": "cyberark-t1074-001", "version": "0.1.0", "type": "micro",
+  "technique": "T1074.001", "source": "cyberark", "coverage_state": "no-telemetry",
+  "eligibility": "requires approved audit export proving local staging evidence", "query": "disabled until source contract is approved",
+  "evidence_output": ["source_record_id", "event_time", "principal_ref", "resource_ref", "raw_reference"]
+}

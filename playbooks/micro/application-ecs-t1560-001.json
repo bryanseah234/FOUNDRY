@@ -1,0 +1,6 @@
+{
+  "id": "application-ecs-t1560-001", "version": "0.1.0", "type": "micro",
+  "technique": "T1560.001", "source": "application-ecs", "coverage_state": "no-telemetry",
+  "eligibility": "requires versioned application-to-ECS field mapping", "query": "disabled until source contract is approved",
+  "evidence_output": ["source_record_id", "event_time", "principal_ref", "resource_ref", "raw_reference"]
+}

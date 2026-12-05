@@ -1,0 +1,15 @@
+{
+  "policy_version": "1.0.0",
+  "automatic_promotion_enabled": false,
+  "approved_by": null,
+  "approved_at": null,
+  "minimum_labeled_positive_cases": null,
+  "minimum_labeled_negative_cases": null,
+  "minimum_shadow_findings": null,
+  "minimum_shadow_hours": null,
+  "minimum_precision": null,
+  "minimum_recall": null,
+  "maximum_ticket_rate_per_day": null,
+  "ticket_route": "review-then-ticket",
+  "shadow_ticket_exception": false
+}

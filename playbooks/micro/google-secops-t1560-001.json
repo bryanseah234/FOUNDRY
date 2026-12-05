@@ -1,0 +1,6 @@
+{
+  "id": "google-secops-t1560-001", "version": "0.1.0", "type": "micro",
+  "technique": "T1560.001", "source": "google-secops-udm", "coverage_state": "candidate-detection",
+  "eligibility": "normalized archive activity with a verified reference", "query": "normalized UDM archive activity in a bounded window",
+  "evidence_output": ["source_record_id", "event_time", "device_ref", "activity_ref", "raw_reference"]
+}
