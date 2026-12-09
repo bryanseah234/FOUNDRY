@@ -31,6 +31,26 @@ It is deliberately separate from ticket-investigation systems. Its upstream hand
 - [Delivery roadmap](docs/ROADMAP.md)
 - [Source-owner question pack](docs/SOURCE-OWNER-QUESTIONS.md)
 
+## Setup (clone and run)
+
+No dependencies, no model, no GPU and no internet are needed: the scaffold is
+standard-library Python (3.11+) over synthetic fixtures, so it runs the same on
+any machine.
+
+```bash
+git clone https://github.com/hongyime/FOUNDRY.git
+cd FOUNDRY
+python -m unittest discover -s tests     # 10 tests; `py` instead of `python` on Windows if needed
+```
+
+## Troubleshooting
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| `python` not found (Windows) | The `py` launcher is the installed entry point | Use `py -m unittest discover -s tests` |
+| `ModuleNotFoundError` for a third-party package | Something outside the scaffold is being imported | The scaffold itself is stdlib-only; check `pyproject.toml` before adding a dependency |
+| A test fails on a fresh clone | Local edits or generated files in the tree | `git status` should be clean; the ledger writes to a path from the config, never into fixtures |
+
 ## MVP scaffold
 
 The executable scaffold is standard-library Python and uses only synthetic,
@@ -51,4 +71,4 @@ enabled. See the source-owner pack before replacing a mock connector.
 
 This repository is a design and research foundation, not a deployed detector. Source-specific integrations and public claims must be verified against the relevant product, tenant configuration, retention, access controls, and safe sample data before implementation.
 
-No license has been selected yet.
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
