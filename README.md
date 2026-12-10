@@ -21,6 +21,8 @@ It is deliberately separate from ticket-investigation systems. Its upstream hand
 
 ## Design documents
 
+Start with the [documentation index](docs/README.md) for what to read when; the documents are:
+
 - [Architecture](docs/ARCHITECTURE.md)
 - [Deterministic coverage model](docs/COVERAGE-MODEL.md)
 - [Playbook model](docs/PLAYBOOKS.md)
